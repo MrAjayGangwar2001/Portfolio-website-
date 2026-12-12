@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://portfolio-ajay-gangwar.vercel.app/sitemap.xml
